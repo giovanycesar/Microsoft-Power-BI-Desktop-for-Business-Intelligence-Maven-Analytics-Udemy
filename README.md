@@ -21,24 +21,24 @@ Management at AdventureWorks—a global cycling equipment and accessories manufa
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./Exec%20Dashboard.webp" width="95%" />
+      <img src="./Exec%20Dashboard.png" width="100%" />
       <br />
       <strong>Executive Dashboard</strong>
     </td>
     <td align="center" width="50%">
-      <img src="./Customer%20Detail.webp" width="95%" />
+      <img src="./Customer%20Detail.png" width="100%" />
       <br />
       <strong>Customer Detail</strong>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="./Map.webp" width="95%" />
+      <img src="./Map.png" width="100%" />
       <br />
       <strong>Regional Sales Map</strong>
     </td>
     <td align="center" width="50%">
-      <img src="./Product%20Detail.webp" width="95%" />
+      <img src="./Product%20Detail.png" width="100%" />
       <br />
       <strong>Product Detail</strong>
     </td>
