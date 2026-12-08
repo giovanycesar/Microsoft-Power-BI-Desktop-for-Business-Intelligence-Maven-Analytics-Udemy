@@ -14,7 +14,25 @@ AdventureWorks needed a centralized, self-service Business Intelligence solution
 
 Management at AdventureWorks—a global cycling equipment and accessories manufacturer—lacked unified visibility into sales, revenue, profit, and product return metrics. Stakeholders only had access to disconnected raw CSV files covering transactions, returns, products, customers, and sales territories from January 2020 through June 2022. How can we transform these raw operational datasets into an automated, scalable Power BI model that enables leadership to monitor core KPIs, diagnose product return drivers, compare regional performance, and pinpoint top customers?
 
-![Exec Dashboard](./Exec%20Dashboard.png)
+---
+
+### Dashboard Preview:
+
+**1. Executive Dashboard**
+![Exec Dashboard](./Dashboard%20Preview/Exec%20Dashboard.png)
+*High-level KPI cards (Revenue, Profit, Orders, Return Rate), weekly revenue trending, category order volume, Top 10 Products with conditional formatting, and monthly performance comparisons.*
+
+**2. Regional Sales Map**
+![Sales Map](./Dashboard%20Preview/Map.png)
+*Geospatial distribution of sales across North America, Europe, and Pacific territories with interactive continent filters.*
+
+**3. Product Detail (Drillthrough & What-If Analysis)**
+![Product Detail](./Dashboard%20Preview/Product%20Detail.png)
+*Product-level drillthrough page featuring monthly target gauges, a `Price Adjustment (%)` what-if parameter for profit simulation, dynamic metric selection, and an AI Smart Narrative summary.*
+
+**4. Customer Detail & Segmentation**
+![Customer Detail](./Dashboard%20Preview/Customer%20Detail.png)
+*Customer KPIs, dynamic trend line (`Total Customers` vs. `Revenue per Customer`), demographic breakdowns by income level and occupation, Top 100 Customers table, and bookmarked insights.*
 
 ---
 
