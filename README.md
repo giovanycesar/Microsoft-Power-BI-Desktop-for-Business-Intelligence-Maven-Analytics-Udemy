@@ -18,21 +18,32 @@ Management at AdventureWorks—a global cycling equipment and accessories manufa
 
 ### Dashboard Preview:
 
-**1. Executive Dashboard**
-![Exec Dashboard](./Dashboard%20Preview/Exec%20Dashboard.png)
-*High-level KPI cards (Revenue, Profit, Orders, Return Rate), weekly revenue trending, category order volume, Top 10 Products with conditional formatting, and monthly performance comparisons.*
-
-**2. Regional Sales Map**
-![Sales Map](./Dashboard%20Preview/Map.png)
-*Geospatial distribution of sales across North America, Europe, and Pacific territories with interactive continent filters.*
-
-**3. Product Detail (Drillthrough & What-If Analysis)**
-![Product Detail](./Dashboard%20Preview/Product%20Detail.png)
-*Product-level drillthrough page featuring monthly target gauges, a `Price Adjustment (%)` what-if parameter for profit simulation, dynamic metric selection, and an AI Smart Narrative summary.*
-
-**4. Customer Detail & Segmentation**
-![Customer Detail](./Dashboard%20Preview/Customer%20Detail.png)
-*Customer KPIs, dynamic trend line (`Total Customers` vs. `Revenue per Customer`), demographic breakdowns by income level and occupation, Top 100 Customers table, and bookmarked insights.*
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./Exec%20Dashboard.webp" width="95%" />
+      <br />
+      <strong>Executive Dashboard</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="./Customer%20Detail.webp" width="95%" />
+      <br />
+      <strong>Customer Detail</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./Map.webp" width="95%" />
+      <br />
+      <strong>Regional Sales Map</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="./Product%20Detail.webp" width="95%" />
+      <br />
+      <strong>Product Detail</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
